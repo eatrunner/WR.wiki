@@ -18,8 +18,9 @@ Wykorzystaliśmy czujnik podczerwieni, gdyż wykazuje on większa precyzje pomia
 Zdjęcia:
 
 ## 2. Algorytm:
+Zdecydowaliśmy się na wykorzystanie klasycznego algorytmu sterowania PID, którego współczynniki zostały dobrane metodą prób i błędów. Wartość błędu obliczana jest na podstawie różnicy wartości
 ### Pomiar:
-Pomiar 
+### Licznie wartości k
 
 
 ***
