@@ -15,7 +15,12 @@ Konstrukcja została wykonana tak, aby robot był stabilny i wytrzymały. Stabil
 Robot ma napęd różnicowy. Zdecydowaliśmy się wykorzystać koła o małej średnicy, gdyż umożliwiło nam to większą precyzję sterowania prędkością ruchu liniowego i obrotowego.  
 Czujniki zostały zamontowane z przodu na wysokości kulki sferycznej. Montaż czujników światła i kolorów bezpośrednio do elementu mocującego kulkę umożliwia zachowanie stałej ich odległości od podłoża co pomaga zachować względną stabilność odczytów. (dodać odległość miedzy czujnikami i wysokosc montażu).  
 Wykorzystaliśmy czujnik podczerwieni, gdyż wykazuje on większa precyzje pomiarów od sonaru.  
+
+***
+
 Zdjęcia:
+
+***
 
 ## 2. Algorytm:
 ### Schemat blokowy:
@@ -38,6 +43,13 @@ Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm 
 
 ## Rezultaty:
 Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach.(tutaj info jak wypadł na zawodach)
+
+***
+Film:
+
+***
+
+
 ## Podsumowanie:
 Zmiana kół na duże powodowała spadek stabilności naszego robota, dlatego zrezygnowaliśmy z ich implementacji. Próby zwiększenia prędkości kończyły się wypadaniem robota z trasy. Powodem tego były zbyt wolne odczyty wartości z czujników. Po przetestowaniu różnych alternatywnych rozwiązań jak m.in. te w/w i alternatywnych algorytmów, stwierdzamy, że robot z taką konstrukcją i oprogramowaniem najlepiej spełnia postawione przed nim zadania.
 ***
