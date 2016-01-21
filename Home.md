@@ -18,11 +18,28 @@ Wykorzystaliśmy czujnik podczerwieni, gdyż wykazuje on większa precyzje pomia
 Zdjęcia:
 
 ## 2. Algorytm:
-Zdecydowaliśmy się na wykorzystanie klasycznego algorytmu sterowania PID, którego współczynniki zostały dobrane metodą prób i błędów. Wartość błędu obliczana jest na podstawie różnicy wartości
+### Schemat blokowy:
+
+***
+(tutaj wstaw zdjęcie)
+
+***
+
 ### Pomiar:
-### Licznie wartości k
+Najpierw pobierana jest wartość z czujnika podczerwieni. Jeżeli wartość ta jest mniejsza od 7 uruchamiany jest algorytm omijania przeszkody. W innym wypadku pobierane są wartości dla kolejno: czujnika kolorów, czujnika światła. Ze względu na bardzo duże różnice w wartościach odczytów między tymi czujnikami oraz na wygodę w implementacji algorytmu PID zdecydowaliśmy się aproksymować liniowo wartości uzyskiwane z czujnika światła tak, aby wartości te były możliwie bliskie sobie. Współczynniki tej aproksymacji uzyskujemy dzięki funkcji calculate(), która jest opisana w dalszej części dokumentacji.
+### Algorytm PID:
+Zdecydowaliśmy się na wykorzystanie klasycznego algorytmu sterowania PID, którego współczynniki zostały dobrane metodą prób i błędów. Wartość błędu obliczana jest na podstawie różnicy wartości między obecnym odczytem a wartością odczytów dla obszaru białego i jest później wykorzystywana w obliczeniu wartości korekcji. Obliczona wartość korekcji jest uwzględniana w ustawianiu wartości wypełnienia PWM serwomechanizmów.
+### Algorytm omijania przeszkód:
+Ze względu na stałe i znane wymiary przeszkody omijamy ją ustawiając czas przejazdu robota w danych kierunkach. Uzyskane efekty są zadowalające.
+### Calculate():
+Funkcja ta pobiera po dziesięć próbek dla pól białych i czarnych i na ich podstawie oblicza współczynniki funkcji liniowej. Wyniki są wyświetlane na monitorze i należy je samodzielnie wpisać do kodu programu(zmienne a1, a2, b). Funkcja te powinna być wykorzystywana tylko przy pierwszym uruchmieniu robota lub gdy zachowanie robota wskazuje na złą kalibracje czujników.
+### Algorytm zabezpieczający:
+Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm zabezpieczający przed wypadnięciem robota z trasy, który obraca robota w kierunku, w którym znajduje się linia, aż czujnik będący po przeciwległej stronie robota niż obrót najedzie na linię. W tym momencie następuje powrót do normalnego algorytmu.
 
-
+## Rezultaty:
+Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach.(tutaj info jak wypadł na zawodach)
+## Podsumowanie:
+Zmiana kół na duże powodowała spadek stabilności naszego robota, dlatego zrezygnowaliśmy z ich implementacji. Próby zwiększenia prędkości kończyły się wypadaniem robota z trasy. Powodem tego były zbyt wolne odczyty wartości z czujników. Po przetestowaniu różnych alternatywnych rozwiązań jak m.in. te w/w i alternatywnych algorytmów, stwierdzamy, że robot z taką konstrukcją i oprogramowaniem najlepiej spełnie postawione przed nim zadania.
 ***
 
 *Więcej informacji na stronie: http://www.ev3dev.org/
