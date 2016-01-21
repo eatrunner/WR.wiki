@@ -39,7 +39,7 @@ Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm 
 ## Rezultaty:
 Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach.(tutaj info jak wypadł na zawodach)
 ## Podsumowanie:
-Zmiana kół na duże powodowała spadek stabilności naszego robota, dlatego zrezygnowaliśmy z ich implementacji. Próby zwiększenia prędkości kończyły się wypadaniem robota z trasy. Powodem tego były zbyt wolne odczyty wartości z czujników. Po przetestowaniu różnych alternatywnych rozwiązań jak m.in. te w/w i alternatywnych algorytmów, stwierdzamy, że robot z taką konstrukcją i oprogramowaniem najlepiej spełnie postawione przed nim zadania.
+Zmiana kół na duże powodowała spadek stabilności naszego robota, dlatego zrezygnowaliśmy z ich implementacji. Próby zwiększenia prędkości kończyły się wypadaniem robota z trasy. Powodem tego były zbyt wolne odczyty wartości z czujników. Po przetestowaniu różnych alternatywnych rozwiązań jak m.in. te w/w i alternatywnych algorytmów, stwierdzamy, że robot z taką konstrukcją i oprogramowaniem najlepiej spełnia postawione przed nim zadania.
 ***
 
 *Więcej informacji na stronie: http://www.ev3dev.org/
