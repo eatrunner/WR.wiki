@@ -1,4 +1,4 @@
-# Dokumentacja Robota "MasterOfDisaster"
+# Robot "MasterOfDisaster"
 ### Autorzy:
 * Karol Niedzielewski
 * Daniel Giełdowski
@@ -32,7 +32,7 @@ Zdecydowaliśmy się na wykorzystanie klasycznego algorytmu sterowania PID, któ
 ### Algorytm omijania przeszkód:
 Ze względu na stałe i znane wymiary przeszkody omijamy ją ustawiając czas przejazdu robota w danych kierunkach. Uzyskane efekty są zadowalające.
 ### Calculate():
-Funkcja ta pobiera po dziesięć próbek dla pól białych i czarnych i na ich podstawie oblicza współczynniki funkcji liniowej. Wyniki są wyświetlane na monitorze i należy je samodzielnie wpisać do kodu programu(zmienne a1, a2, b). Funkcja te powinna być wykorzystywana tylko przy pierwszym uruchmieniu robota lub gdy zachowanie robota wskazuje na złą kalibracje czujników.
+Funkcja ta pobiera po dziesięć próbek dla obszarów białych i czarnych i na ich podstawie oblicza współczynniki funkcji liniowej. Wyniki są wyświetlane na monitorze i należy je samodzielnie wpisać do kodu programu(zmienne a1, a2, b). Funkcja te powinna być wykorzystywana tylko przy pierwszym uruchmieniu robota lub gdy zachowanie robota wskazuje na złą kalibracje czujników.
 ### Algorytm zabezpieczający:
 Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm zabezpieczający przed wypadnięciem robota z trasy, który obraca robota w kierunku, w którym znajduje się linia, aż czujnik będący po przeciwległej stronie robota niż obrót najedzie na linię. W tym momencie następuje powrót do normalnego algorytmu.
 
