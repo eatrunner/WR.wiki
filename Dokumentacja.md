@@ -34,7 +34,7 @@ Ze względu na stałe i znane wymiary przeszkody omijamy ją ustawiając czas pr
 ### Calculate():
 Funkcja ta pobiera po dziesięć próbek dla obszarów białych i czarnych i na ich podstawie oblicza współczynniki funkcji liniowej. Wyniki są wyświetlane na monitorze i należy je samodzielnie wpisać do kodu programu(zmienne a1, a2, b). Funkcja te powinna być wykorzystywana tylko przy pierwszym uruchomieniu robota lub gdy zachowanie robota wskazuje na złą kalibracje czujników.
 ### Algorytm zabezpieczający:
-Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm zabezpieczający przed wypadnięciem robota z trasy, który obraca robota w kierunku, w którym znajduje się linia, aż czujnik będący po przeciwległej stronie robota niż obrót najedzie na linię. W tym momencie następuje powrót do normalnego algorytmu.
+Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm zabezpieczający przed wypadnięciem robota z trasy, który obraca robota w kierunku, w którym znajduje się linia, aż czujnik, będący po przeciwległej stronie robota niż jego obrót, najedzie na linię. W tym momencie następuje powrót do normalnego algorytmu.
 
 ## Rezultaty:
 Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach.(tutaj info jak wypadł na zawodach)
