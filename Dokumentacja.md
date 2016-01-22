@@ -42,7 +42,7 @@ Funkcja ta pobiera po dziesięć próbek dla obszarów białych i czarnych i na 
 Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm zabezpieczający przed wypadnięciem robota z trasy, który obraca robota w kierunku, w którym znajduje się linia, aż czujnik, będący po przeciwległej stronie robota niż jego obrót, najedzie na linię. W tym momencie następuje powrót do normalnego algorytmu.
 
 ## Rezultaty:
-Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach.(tutaj info jak wypadł na zawodach)
+Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach. Na zawodach robot zajął drugie miejsce z czasem 19 sekund.
 
 ***
 Film:
