@@ -45,7 +45,7 @@ Jeżeli wartość błędu przekroczy pewną wartość uruchamiany jest algorytm 
 Robot pokonuje trasę wydajnie i bezbłędnie. Nie oscyluje na prostych ani na zakrętach ani na łukach. Na zawodach robot zajął drugie miejsce z czasem 19 sekund.
 
 ***
-Film:
+Film:[MasterOfDisaster](https://youtu.be/IJOYPBXVobk)
 
 ***
 
