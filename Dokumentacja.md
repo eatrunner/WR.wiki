@@ -18,10 +18,10 @@ Wykorzystaliśmy czujnik podczerwieni, gdyż wykazuje on większa precyzje pomia
 
 ***
 
-Zdjęcia:![Przód](https://github.com/Dangield/WR/blob/master/DSC02043.JPG)
-![Lewa strona](https://github.com/Dangield/WR/blob/master/DSC02044.JPG)
-![Tył](https://github.com/Dangield/WR/blob/master/DSC02045.JPG)
-![Prawa strona](https://github.com/Dangield/WR/blob/master/DSC02046.JPG)
+Zdjęcia:![Przód](https://github.com/Dangield/WR-Photos/blob/master/DSC02043.JPG)
+![Lewa strona](https://github.com/Dangield/WR-Photos/blob/master/DSC02044.JPG)
+![Tył](https://github.com/Dangield/WR-Photos/blob/master/DSC02045.JPG)
+![Prawa strona](https://github.com/Dangield/WR-Photos/blob/master/DSC02046.JPG)
 
 ***
 
