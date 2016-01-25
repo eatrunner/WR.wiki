@@ -18,7 +18,7 @@ Wykorzystaliśmy czujnik podczerwieni, gdyż wykazuje on większa precyzje pomia
 
 ***
 
-Zdjęcia:
+Zdjęcia:![Przód](https://github.com/Dangield/WR/blob/master/DSC02043.JPG)
 
 ***
 
