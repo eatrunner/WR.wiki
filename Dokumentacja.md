@@ -29,7 +29,7 @@ Zdjęcia:![Przód](https://github.com/Dangield/WR-Photos/blob/master/DSC02043.JP
 ### Schemat blokowy:
 
 ***
-(tutaj wstaw zdjęcie)
+![Schemat blokowy](https://github.com/Dangield/WR-Photos/blob/master/Follow%20the%20line%20-%20New%20Page.png)
 
 ***
 
